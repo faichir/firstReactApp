@@ -9,6 +9,7 @@ function Header ({title,subtitle}){
             <p>{subtitle}</p>
         </Header>
             <p>Header Section</p>
+            <p> Welcome to Zuru World</p>
         </>
     )
 }
