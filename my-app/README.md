@@ -48,3 +48,7 @@ Header -  banner detail
 Teamcard -  showcase of a team member
 Team list  -  list showcase of team members
 Footer 
+
+## Styling Approaches in React
+- Global CSS : index.css : global resers, fonts/base styles 
+- CSS files per component: App.css
