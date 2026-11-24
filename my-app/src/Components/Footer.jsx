@@ -1,7 +1,9 @@
 function Footer () {
   return (
     <>
-      <p>Header Section</p>
+      <p>Footer Section</p>
+      <p>Email address</p>
+
     </>
   );
 }
