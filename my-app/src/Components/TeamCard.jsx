@@ -1,7 +1,9 @@
-function TeamCard() {
+function TeamCard({member}) {
   return (
     <>
-      <p>Team Crad section</p>
+      <p>Team Card section</p>
+      <h3>{member.name}</h3>
+      <p>{member.role}</p>
     </>
   );
 }
