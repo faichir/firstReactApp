@@ -1,11 +1,8 @@
-function Footer () {
+export default function Footer() {
   return (
-    <>
-      <p>Footer Section</p>
-      <p>Email address</p>
-
-    </>
+    <footer className="footer" id="contact">
+      <p>© 2026 CreativeStudio — Nairobi, Kenya</p>
+      <p>hello@creativestudio.co.ke | 0712 345 678</p>
+    </footer>
   );
 }
-
-export default Footer;
